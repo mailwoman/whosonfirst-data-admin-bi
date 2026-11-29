@@ -9,6 +9,19 @@
     "geom:bbox":"30.3001,-3.3636,30.3001,-3.3636",
     "geom:latitude":-3.3636,
     "geom:longitude":30.3001,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"7670616",
+    "gn:asciiname":"Nyamuyaga",
+    "gn:country_code":"BI",
+    "gn:dem":1839,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13409444,
+    "gn:latitude":-3.3636,
+    "gn:longitude":30.3001,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Nyamuyaga",
+    "gn:timezone":"Africa/Bujumbura",
     "iso:country":"BI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759547 (Ruyigi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409444: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409444"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012660,
-    "wof:lastmodified":1795735169,
+    "wof:lastmodified":1795932371,
     "wof:name":"Nyamuyaga",
     "wof:parent_id":1108759547,
     "wof:placetype":"locality",

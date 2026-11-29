@@ -9,6 +9,19 @@
     "geom:bbox":"29.082,-2.8095,29.082,-2.8095",
     "geom:latitude":-2.8095,
     "geom:longitude":29.082,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"7670613",
+    "gn:asciiname":"Rugombo",
+    "gn:country_code":"BI",
+    "gn:dem":938,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":429956,
+    "gn:latitude":-2.8095,
+    "gn:longitude":29.082,
+    "gn:modification_date":"2021-05-18",
+    "gn:name":"Rugombo",
+    "gn:timezone":"Africa/Bujumbura",
     "iso:country":"BI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759533 (Rugombo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 429956: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/429956"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012647,
-    "wof:lastmodified":1795735169,
+    "wof:lastmodified":1795932371,
     "wof:name":"Rugombo",
     "wof:parent_id":1108759533,
     "wof:placetype":"locality",

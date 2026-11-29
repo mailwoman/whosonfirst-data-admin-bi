@@ -9,6 +9,19 @@
     "geom:bbox":"30.28834,-3.26901,30.28834,-3.26901",
     "geom:latitude":-3.26901,
     "geom:longitude":30.28834,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"9171859",
+    "gn:asciiname":"Kibande",
+    "gn:country_code":"BI",
+    "gn:dem":1433,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13409442,
+    "gn:latitude":-3.26901,
+    "gn:longitude":30.28834,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Kibande",
+    "gn:timezone":"Africa/Bujumbura",
     "iso:country":"BI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85668735 (Ruyigi), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409442: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409442"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090086,
-    "wof:lastmodified":1795746210,
+    "wof:lastmodified":1795932371,
     "wof:name":"Kibande",
     "wof:parent_id":85668735,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.8643,-2.9547,29.8643,-2.9547",
     "geom:latitude":-2.9547,
     "geom:longitude":29.8643,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"7670822",
+    "gn:asciiname":"Gitaramuka",
+    "gn:country_code":"BI",
+    "gn:dem":1614,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13409419,
+    "gn:latitude":-2.9547,
+    "gn:longitude":29.8643,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Gitaramuka",
+    "gn:timezone":"Africa/Bujumbura",
     "iso:country":"BI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421201115 (Ngozi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409419: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409419"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012658,
-    "wof:lastmodified":1795735169,
+    "wof:lastmodified":1795932371,
     "wof:name":"Gitaramuka",
     "wof:parent_id":421201115,
     "wof:placetype":"locality",

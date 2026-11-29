@@ -9,6 +9,19 @@
     "geom:bbox":"29.3654,-3.3181,29.3654,-3.3181",
     "geom:latitude":-3.3181,
     "geom:longitude":29.3654,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"12237758",
+    "gn:asciiname":"Mutimbuzi",
+    "gn:country_code":"BI",
+    "gn:dem":799,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":425286,
+    "gn:latitude":-3.3181,
+    "gn:longitude":29.3654,
+    "gn:modification_date":"2021-05-19",
+    "gn:name":"Mutimbuzi",
+    "gn:timezone":"Africa/Bujumbura",
     "iso:country":"BI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759507 (Ntahangwa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 425286: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/425286"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012645,
-    "wof:lastmodified":1795735169,
+    "wof:lastmodified":1795932371,
     "wof:name":"Mutimbuzi",
     "wof:parent_id":1108759507,
     "wof:placetype":"locality",
