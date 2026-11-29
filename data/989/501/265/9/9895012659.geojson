@@ -9,6 +9,19 @@
     "geom:bbox":"29.9499,-2.8359,29.9499,-2.8359",
     "geom:latitude":-2.8359,
     "geom:longitude":29.9499,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"9171874",
+    "gn:asciiname":"Gashari",
+    "gn:country_code":"BI",
+    "gn:dem":1608,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13409420,
+    "gn:latitude":-2.8359,
+    "gn:longitude":29.9499,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Gashari",
+    "gn:timezone":"Africa/Bujumbura",
     "iso:country":"BI",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759431 (Kiremba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409420: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409420"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012659,
-    "wof:lastmodified":1795735169,
+    "wof:lastmodified":1795932371,
     "wof:name":"Gashari",
     "wof:parent_id":1108759431,
     "wof:placetype":"locality",
